@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Durban Fitness Hub | Start Your Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#050507;--bg-2:#0e0e12;--card:#111116;--text:#ffffff;--muted:#a0a0b0;--neon-1:#00f5d4;--neon-2:#ff00c8;--radius:14px;--shadow:0 0 25px rgba(0,245,212,.15)}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}img{max-width:100%;display:block;border-radius:12px}a{color:inherit;text-decoration:none}.container{width:min(1100px,90%);margin-inline:auto}.section{padding:70px 0}.section-dark{background:var(--bg-2)}.section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.2rem,5vw,3rem);letter-spacing:1.5px;text-align:center;margin-bottom:40px;color:var(--text)}.section-title span{background:linear-gradient(90deg,var(--neon-1),var(--neon-2));-webkit-background-clip:text;background-clip:text;color:transparent}.nav{position:sticky;top:0;z-index:50;background:rgba(5,5,7,.85);backdrop-filter:blur(10px);border-bottom:1px solid rgba(0,245,212,.1)}.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}.logo{font-family:'Bebas Neue';font-size:1.8rem;letter-spacing:1px}.logo span{color:var(--neon-1)}.nav-links{display:none;gap:22px}.nav-links a{font-weight:600;color:var(--muted);transition:.2s}.nav-links a:hover{color:var(--neon-1)}.nav-links.show{display:flex;position:absolute;top:60px;left:0;right:0;background:var(--bg-2);flex-direction:column;padding:20px 0;border-bottom:1px solid rgba(0,245,212,.1)}.nav-links.show a{padding:12px 20px;text-align:center}.hamburger{display:block;background:none;border:0;color:var(--text);font-size:1.8rem;cursor:pointer}.btn{display:inline-block;padding:14px 28px;border-radius:12px;font-weight:700;transition:.25s;border:2px solid transparent;cursor:pointer;text-transform:uppercase;letter-spacing:1px;text-align:center}.btn-primary{background:linear-gradient(90deg,var(--neon-1),var(--neon-2));color:#000;box-shadow:0 0 20px rgba(0,245,212,.4)}.btn-primary:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 0 35px rgba(255,0,200,.5)}.btn-outline{border-color:var(--neon-1);color:var(--neon-1)}.btn-outline:hover{background:var(--neon-1);color:#000}.btn-full{width:100%}.hero{position:relative;min-height:90vh;display:grid;place-items:center;text-align:center;overflow:hidden}.hero::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(5,5,7,.8),rgba(5,5,7,.95)),url('https://images.unsplash.com/photo-1534438327276-14e39ea117db?q=80&w=1600&auto=format') center/cover no-repeat;animation:neonPulse 8s ease-in-out infinite}@keyframes neonPulse{0%,100%{filter:brightness(1)}50%{filter:brightness(1.2) hue-rotate(-10deg)}}.hero h1{font-family:'Bebas Neue';font-size:clamp(3rem,9vw,6rem);line-height:1;text-transform:uppercase;letter-spacing:2px;margin-bottom:14px}.hero h1 span{color:var(--neon-1);text-shadow:0 0 15px var(--neon-1)}.slogan{font-size:clamp(1rem,3vw,1.3rem);color:var(--muted);max-width:550px;margin:0 auto 28px;font-weight:600}.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.grid-3{display:grid;gap:20px;grid-template-columns:1fr}.card{background:var(--card);border-radius:var(--radius);border:1px solid rgba(255,255,255,.05);overflow:hidden;transition:.3s;cursor:pointer;position:relative}.card:hover{transform:translateY(-6px);border-color:var(--neon-1);box-shadow:var(--shadow)}.card::after{content:'Tap to Join →';position:absolute;bottom:16px;right:20px;font-size:.85rem;font-weight:700;color:var(--neon-1);opacity:0;transition:.3s}.card:hover::after{opacity:1}.card img{height:200px;width:100%;object-fit:cover;border-radius:var(--radius) var(--radius) 0 0}.card-content{padding:20px 20px 40px}.card h3{font-family:'Bebas Neue';font-size:1.5rem;margin-bottom:8px;letter-spacing:1px}.card p{color:var(--muted);font-size:.95rem}.about-wrap{display:grid;gap:30px;grid-template-columns:1fr;align-items:center}.about-wrap img{border:2px solid var(--neon-2);box-shadow:0 0 30px rgba(255,0,200,.2);height:400px;width:100%;object-fit:cover}.about-text h2{text-align:left}.about-text p{color:var(--muted);margin-bottom:12px}.testimonial{background:var(--card);padding:24px;border-radius:var(--radius);border-left:3px solid var(--neon-1)}.testimonial p{color:var(--muted);margin-bottom:10px;font-style:italic}.testimonial strong{color:var(--neon-1)}.cta{text-align:center;padding:80px 0;background:radial-gradient(circle at center,rgba(0,245,212,.08),transparent 70%)}.cta h2{font-family:'Bebas Neue';font-size:clamp(2.2rem,6vw,3.5rem);margin-bottom:12px}.footer{padding:50px 0 20px;background:#000;border-top:1px solid rgba(0,245,212,.1)}.footer-grid{display:grid;gap:30px;grid-template-columns:1fr;margin-bottom:30px;text-align:center}.footer h3{font-family:'Bebas Neue';margin-bottom:10px;color:var(--neon-1)}.footer p,.footer a{color:var(--muted)}.socials{display:flex;gap:16px;justify-content:center;margin-top:12px}.socials a{display:grid;place-items:center;width:42px;height:42px;border:1px solid #333;border-radius:50%;transition:.3s}.socials a:hover{border-color:var(--neon-1);background:rgba(0,245,212,.1);transform:translateY(-3px);box-shadow:0 0 15px rgba(0,245,212,.3)}.socials svg{width:20px;height:20px;fill:var(--muted);transition:.3s}.socials a:hover svg{fill:var(--neon-1)}.copy{text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid rgba(255,255,255,.06);padding-top:20px}.modal{display:none;position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.85);backdrop-filter:blur(5px);place-items:center;padding:20px}.modal.show{display:grid}.modal-content{background:var(--card);padding:30px;border-radius:var(--radius);width:min(500px,100%);border:1px solid var(--neon-1);position:relative;animation:slideUp.3s ease;max-height:90vh;overflow-y:auto}@keyframes slideUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}.modal-close{position:absolute;top:15px;right:15px;background:none;border:0;color:var(--text);font-size:1.8rem;cursor:pointer;line-height:1}.modal h3{font-family:'Bebas Neue';font-size:2rem;margin-bottom:20px;color:var(--neon-1)}.form-group{margin-bottom:16px}.form-group label{display:block;margin-bottom:6px;font-weight:600;color:var(--muted)}.form-group input,.form-group select{width:100%;padding:12px;border-radius:10px;border:1px solid #333;background:var(--bg);color:var(--text);font-family:inherit;font-size:1rem}.form-group input:focus,.form-group select:focus{outline:2px solid var(--neon-1);border-color:transparent}.fade-in{opacity:0;transform:translateY(20px);animation:fade.8s ease forwards}@keyframes fade{to{opacity:1;transform:translateY(0)}}@media(min-width:768px){.nav-links{display:flex;position:static;background:none;flex-direction:row;padding:0;border:0}.nav-links.show{display:flex}.hamburger{display:none}.grid-3{grid-template-columns:repeat(3,1fr)}.about-wrap{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:repeat(3,1fr);text-align:left}.socials{justify-content:flex-start}}
+  </style>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Durban<span>Fitness</span>Hub</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="#programs">Programs</a>
+        <a href="trainers.html">Coaches</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container fade-in" style="animation-delay:.2s">
+      <h1>Train Hard. <span>Win Hard.</span></h1>
+      <p class="slogan">Durban's most intense gym. Real people. Real results. No fluff. Join the hub where competitors become family.</p>
+      <div class="hero-cta">
+        <button class="btn btn-primary open-join" data-plan="Free Trial">Start Your Journey</button>
+        <a href="#programs" class="btn btn-outline">View Programs</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" class="section">
+    <div class="container">
+      <h2 class="section-title">What We <span>Offer</span></h2>
+      <div class="grid-3">
+        <div class="card fade-in open-join" data-plan="Strength & Power" style="animation-delay:.1s">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=600&auto=format" alt="Durban athletes strength training">
+          <div class="card-content">
+            <h3>Strength & Power</h3>
+            <p>Olympic lifting, power racks, and S&C coaches who push you past your limit. Built for athletes, by athletes.</p>
+          </div>
+        </div>
+        <div class="card fade-in open-join" data-plan="HIIT & Combat" style="animation-delay:.2s">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=600&auto=format" alt="Group HIIT class in Durban">
+          <div class="card-content">
+            <h3>HIIT & Combat</h3>
+            <p>High-energy group classes. Boxing, Muay Thai, and metabolic conditioning. Sweat it out with your crew.</p>
+          </div>
+        </div>
+        <div class="card fade-in open-join" data-plan="Recovery Lab" style="animation-delay:.3s">
+          <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?q=80&w=600&auto=format" alt="Recovery and mobility session">
+          <div class="card-content">
+            <h3>Recovery Lab</h3>
+            <p>Ice baths, mobility, and sports massage. We build beasts, then we rebuild them better. Community comes first.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" class="section section-dark">
+    <div class="container about-wrap">
+      <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?q=80&w=800&auto=format" alt="Diverse group of Durban gym members training together">
+      <div class="about-text fade-in">
+        <h2 class="section-title" style="text-align:left">Built By <span>Durban, For Durban</span></h2>
+        <p>We’re not a faceless chain. We’re your neighbors. Durban Fitness Hub is a family of fighters, runners, lifters, and beginners who show up for each other.</p>
+        <p>Competitive spirit on the floor. Respect and welcome off it. That’s the Durban way. 24/7 access, Umhlanga location, zero intimidation.</p>
+        <button class="btn btn-primary open-join" data-plan="Full Access" style="margin-top:16px">Join The Family</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Member <span>Stories</span></h2>
+      <div class="grid-3">
+        <div class="testimonial fade-in" style="animation-delay:.1s">
+          <p>“I was scared to start. Everyone here hyped me up instead of judging. Lost 15kg and gained a second family.”</p>
+          <strong>- Zinhle, 28</strong>
+        </div>
+        <div class="testimonial fade-in" style="animation-delay:.2s">
+          <p>“The energy at 5am HIIT is insane. Neon lights, loud music, real Durban grit. Best gym in KZN.”</p>
+          <strong>- Jason, 34</strong>
+        </div>
+        <div class="testimonial fade-in" style="animation-delay:.3s">
+          <p>“Coaches actually care. They program for ME, not just copy-paste. I’m stronger than I’ve ever been.”</p>
+          <strong>- Priya, 22</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="cta">
+    <div class="container fade-in">
+      <h2>Ready To Start Your Journey?</h2>
+      <p style="color:var(--muted);margin-bottom:20px">First session is free. Come feel the Durban intensity.</p>
+      <button class="btn btn-primary open-join" data-plan="Free Session">Claim Free Session</button>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><h3>Durban Fitness Hub</h3><p>45 Ridge Rd, Umhlanga Rocks, KZN</p><p>+27 76 462 27708</p></div>
+      <div><h3>Hours</h3><p>Open 24/7 for Members</p><p>Staffed: 5am - 9pm Daily</p></div>
+      <div><h3>Follow The Grind</h3>
+        <div class="socials">
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="container copy">© 2026 Durban Fitness Hub. No Pain. No Gain. No Excuses.</div>
+  </footer>
+
+  <!-- QUICK BOOK CLASS MODAL -->
+  <div class="modal" id="classModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeClassModal">&times;</button>
+      <h3 id="classModalTitle">Book Class</h3>
+      <form id="classForm">
+        <div class="form-group"><label>Full Name</label><input type="text" required placeholder="Siya Ngcobo"></div>
+        <div class="form-group"><label>WhatsApp Number</label><input type="tel" required placeholder="0712345678"></div>
+        <div class="form-group"><label>Class</label><input type="text" id="className" readonly></div>
+        <button type="submit" class="btn btn-primary btn-full">Send WhatsApp Booking</button>
+        <p style="color:var(--muted);font-size:.85rem;text-align:center;margin-top:12px">We'll confirm your spot ASAP 💪</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- DETAILED JOIN GYM MODAL -->
+  <div class="modal" id="joinModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeJoinModal">&times;</button>
+      <h3>Start Your Journey</h3>
+      <form id="joinForm">
+        <div class="form-group"><label>Full Name</label><input type="text" required placeholder="Siya Ngcobo"></div>
+        <div class="form-group"><label>WhatsApp Number</label><input type="tel" required placeholder="+27 82 555 0123"></div>
+        <div class="form-group"><label>Age</label><input type="number" min="16" max="99" required placeholder="25"></div>
+        <div class="form-group"><label>Main Goal</label><select required><option value="">Choose one...</option><option value="Lose Weight">Lose Weight</option><option value="Build Muscle">Build Muscle</option><option value="Get Stronger">Get Stronger</option><option value="General Fitness">General Fitness</option><option value="Train for Sport">Train for Sport</option></select></div>
+        <div class="form-group"><label>Do you need a coach?</label><select required><option value="">Choose one...</option><option value="Yes - 1-on-1">Yes - I want 1-on-1 coaching</option><option value="Group Classes">Group classes are fine</option><option value="Not Sure">Not sure yet</option><option value="No">No, I train alone</option></select></div>
+        <div class="form-group"><label>Program Interest</label><select id="programSelect" required><option value="">Choose one...</option><option value="Free Trial">Free Trial Session First</option><option value="Strength & Power">Strength & Power</option><option value="HIIT & Combat">HIIT & Combat</option><option value="Recovery Lab">Recovery Lab</option><option value="Full Access">Full Access Membership</option></select></div>
+        <button type="submit" class="btn btn-primary btn-full">Send WhatsApp Application</button>
+        <p style="color:var(--muted);font-size:.85rem;text-align:center;margin-top:12px">We'll message you within 1 hour to onboard you 🔥</p>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+      hamburger.textContent = navLinks.classList.contains('show')? '✕' : '☰';
+    });
+    document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => {
+      navLinks.classList.remove('show');
+      hamburger.textContent = '☰';
+    }));
+
+    const classModal = document.getElementById('classModal');
+    const classModalTitle = document.getElementById('classModalTitle');
+    const classNameInput = document.getElementById('className');
+    document.querySelectorAll('.book-class').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const className = btn.getAttribute('data-class') || 'Class';
+        const day = btn.getAttribute('data-day') || '';
+        const coach = btn.getAttribute('data-coach') || '';
+        classModalTitle.textContent = `Book: ${className}`;
+        classNameInput.value = `${className} - ${day} with ${coach}`;
+        classModal.classList.add('show');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    const joinModal = document.getElementById('joinModal');
+    document.querySelectorAll('.open-join').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const plan = btn.getAttribute('data-plan') || 'Free Trial';
+        document.getElementById('programSelect').value = plan;
+        joinModal.classList.add('show');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    document.getElementById('closeClassModal').addEventListener('click', () => {
+      classModal.classList.remove('show');
+      document.body.style.overflow = 'auto';
+    });
+    document.getElementById('closeJoinModal').addEventListener('click', () => {
+      joinModal.classList.remove('show');
+      document.body.style.overflow = 'auto';
+    });
+
+    [classModal, joinModal].forEach(modal => {
+      modal.addEventListener('click', (e) => {
+        if(e.target === modal) {
+          modal.classList.remove('show');
+          document.body.style.overflow = 'auto';
+        }
+      });
+    });
+
+    document.getElementById('classForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = e.target.querySelector('input[type="text"]').value;
+      const phone = e.target.querySelector('input[type="tel"]').value;
+      const classInfo = classNameInput.value;
+      const msg = `Aweh Durban Fitness Hub! I'm ${name}. Booking: ${classInfo}. My number: ${phone}`;
+      window.open(`https://wa.me/27764627708?text=${encodeURIComponent(msg)}`, '_blank');
+      classModal.classList.remove('show');
+      document.body.style.overflow = 'auto';
+      e.target.reset();
+    });
+
+    document.getElementById('joinForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const inputs = e.target.querySelectorAll('input');
+      const selects = e.target.querySelectorAll('select');
+      const name = inputs[0].value;
+      const phone = inputs[1].value;
+      const age = inputs[2].value;
+      const goal = selects[0].value;
+      const coach = selects[1].value;
+      const program = selects[2].value;
+      const msg = `NEW MEMBER APPLICATION 🔥\nName: ${name}\nAge: ${age}\nWhatsApp: ${phone}\nGoal: ${goal}\nCoach: ${coach}\nProgram: ${program}`;
+      window.open(`https://wa.me/27764627708?text=${encodeURIComponent(msg)}`, '_blank');
+      joinModal.classList.remove('show');
+      document.body.style.overflow = 'auto';
+      e.target.reset();
+    });
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) entry.target.classList.add('fade-in');
+      });
+    }, {threshold:.1});
+    document.querySelectorAll('.card,.testimonial,.about-text').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
